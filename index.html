@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#07090d" />
+  <meta name="description" content="Vortex is a polished educational security-tool showcase for authorized labs, learning, and system diagnostics." />
+  <meta name="color-scheme" content="dark" />
+
+  <meta property="og:title" content="Vortex — Educational Security Toolkit Showcase" />
+  <meta property="og:description" content="Explore the Vortex interface, modules, screenshots, and responsible-use principles." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/screenshots/vortex-dashboard.png" />
+
+  <title>Vortex — Educational Security Toolkit Showcase</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <canvas id="network-bg" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="shell nav-wrap">
+      <a class="brand" href="#top" aria-label="Vortex home">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span>VORTEX</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle>
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation" data-nav>
+        <a href="#features">Modules</a>
+        <a href="#gallery">Screenshots</a>
+        <a href="#safety">Responsible use</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="https://discord.gg/PwpavmY6Kv" target="_blank" rel="noopener noreferrer">Join Discord</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero shell section-pad">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> Educational showcase • Authorized environments only</div>
+        <h1>Security tooling,<br /><span class="gradient-text">presented with impact.</span></h1>
+        <p class="lede">
+          A modern showcase site for <strong>Vortex</strong>—a terminal-inspired collection of learning, diagnostics, privacy, and system-utility modules. Designed to look sharp on GitHub Pages and work offline.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#gallery">Explore the interface</a>
+          <a class="button button-ghost" href="https://discord.gg/PwpavmY6Kv" target="_blank" rel="noopener noreferrer">
+            Discord community <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="trust-row" aria-label="Project highlights">
+          <div><strong>32</strong><span>interface modules</span></div>
+          <div><strong>100%</strong><span>static showcase</span></div>
+          <div><strong>Local</strong><span>offline-ready</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1" aria-label="Animated Vortex terminal preview">
+        <div class="glow-orb orb-one"></div>
+        <div class="glow-orb orb-two"></div>
+        <div class="terminal-card tilt-card" data-tilt>
+          <div class="terminal-topbar">
+            <div class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span>vortex://showcase</span>
+            <span class="terminal-state">SECURE</span>
+          </div>
+          <div class="terminal-body">
+            <pre class="ascii" aria-hidden="true">██╗   ██╗ ██████╗ ██████╗ ████████╗███████╗██╗  ██╗
+██║   ██║██╔═══██╗██╔══██╗╚══██╔══╝██╔════╝╚██╗██╔╝
+██║   ██║██║   ██║██████╔╝   ██║   █████╗   ╚███╔╝
+╚██╗ ██╔╝██║   ██║██╔══██╗   ██║   ██╔══╝   ██╔██╗
+ ╚████╔╝ ╚██████╔╝██║  ██║   ██║   ███████╗██╔╝ ██╗
+  ╚═══╝   ╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═╝</pre>
+            <div class="terminal-lines" aria-live="polite">
+              <p><span class="prompt">vortex@lab:~$</span> <span data-typewriter></span><span class="cursor">_</span></p>
+              <p class="terminal-muted">[✓] showcase interface initialized</p>
+              <p class="terminal-muted">[✓] local assets verified</p>
+              <p><span class="accent-cyan">[i]</span> Use only with explicit authorization.</p>
+            </div>
+            <div class="terminal-grid" aria-hidden="true">
+              <span>NETWORK</span><span>DIAGNOSTICS</span><span>PRIVACY</span><span>LEARNING</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="marquee" aria-label="Capabilities overview">
+      <div class="marquee-track">
+        <span>NETWORK ANALYSIS</span><i>◆</i><span>SYSTEM INFO</span><i>◆</i><span>WHOIS LOOKUP</span><i>◆</i><span>FILE HASHING</span><i>◆</i><span>SECURE WIPING</span><i>◆</i><span>PROCESS MONITORING</span><i>◆</i>
+        <span>NETWORK ANALYSIS</span><i>◆</i><span>SYSTEM INFO</span><i>◆</i><span>WHOIS LOOKUP</span><i>◆</i><span>FILE HASHING</span><i>◆</i><span>SECURE WIPING</span><i>◆</i><span>PROCESS MONITORING</span><i>◆</i>
+      </div>
+    </section>
+
+    <section id="features" class="shell section-pad">
+      <div class="section-heading reveal">
+        <div>
+          <p class="kicker">A focused interface</p>
+          <h2>One console. Clear categories.</h2>
+        </div>
+        <p>Vortex organizes a broad set of educational and administrative utilities into a fast terminal menu. The website presents the experience without running any security modules.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <div class="feature-icon">01</div>
+          <h3>Network diagnostics</h3>
+          <p>Port visibility, service inventory, DNS and WHOIS lookups, ping checks, and interface information for systems you are authorized to inspect.</p>
+          <ul>
+            <li>Port and service overview</li>
+            <li>DNS / WHOIS utilities</li>
+            <li>Network interface details</li>
+          </ul>
+        </article>
+
+        <article class="feature-card reveal delay-1">
+          <div class="feature-icon">02</div>
+          <h3>System utilities</h3>
+          <p>Quick access to process, storage, system, and log information through a consistent terminal-first workflow.</p>
+          <ul>
+            <li>Process and system monitoring</li>
+            <li>Disk usage and log cleanup</li>
+            <li>Local service enumeration</li>
+          </ul>
+        </article>
+
+        <article class="feature-card reveal delay-2">
+          <div class="feature-icon">03</div>
+          <h3>Privacy & integrity</h3>
+          <p>Utilities that help demonstrate secure handling concepts, including hashing, encryption, password generation, and secure deletion.</p>
+          <ul>
+            <li>File hashing and encryption</li>
+            <li>Password generation</li>
+            <li>Secure wipe concepts</li>
+          </ul>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-icon">04</div>
+          <h3>Controlled lab learning</h3>
+          <p>Selected training modules are intended only for isolated labs, capture-the-flag exercises, and environments where written permission is present.</p>
+          <ul>
+            <li>Clear authorization boundary</li>
+            <li>No attack functionality on this site</li>
+            <li>Responsible-use guidance</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-section section-pad">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <div>
+            <p class="kicker">Interface gallery</p>
+            <h2>Terminal energy, polished presentation.</h2>
+          </div>
+          <p>Click either image for a full-size view. Both screenshots are included in the GitHub-ready project and the Windows showcase launcher.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="shot-card reveal" type="button" data-image="assets/screenshots/vortex-auth.png" data-alt="Vortex authentication menu with login, sign up, and exit options">
+            <span class="shot-label">Authentication gateway</span>
+            <img src="assets/screenshots/vortex-auth.png" alt="Vortex authentication menu with login, sign up, and exit options" loading="lazy" />
+            <span class="shot-action">View full size ↗</span>
+          </button>
+
+          <button class="shot-card shot-large reveal delay-1" type="button" data-image="assets/screenshots/vortex-dashboard.png" data-alt="Vortex main terminal dashboard listing utility modules">
+            <span class="shot-label">Main module console</span>
+            <img src="assets/screenshots/vortex-dashboard.png" alt="Vortex main terminal dashboard listing utility modules" loading="lazy" />
+            <span class="shot-action">View full size ↗</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="shell section-pad">
+      <div class="safety-panel reveal">
+        <div class="safety-copy">
+          <p class="kicker">Responsible use</p>
+          <h2>Power requires permission.</h2>
+          <p>Vortex should be used only on devices, networks, and accounts you own or have explicit written authorization to test. The showcase website is intentionally non-operational: it displays the project’s interface and documentation but does not execute scanning, intrusion, denial-of-service, credential, or remote-access features.</p>
+          <div class="safety-badges">
+            <span>✓ Local showcase</span>
+            <span>✓ No telemetry</span>
+            <span>✓ No attack code</span>
+          </div>
+        </div>
+        <div class="safety-code" aria-label="Responsible-use policy summary">
+          <div><span>policy.authorization</span><strong>required</strong></div>
+          <div><span>policy.scope</span><strong>documented</strong></div>
+          <div><span>policy.environment</span><strong>isolated</strong></div>
+          <div><span>showcase.execution</span><strong>false</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="deploy" class="shell section-pad deploy-section">
+      <div class="deploy-card reveal">
+        <div>
+          <p class="kicker">GitHub ready</p>
+          <h2>Upload. Enable Pages. Share.</h2>
+          <p>The downloadable project includes clean static files, offline support, metadata, a manifest, and a README with deployment steps. No framework or build command is required.</p>
+        </div>
+        <ol class="deploy-steps">
+          <li><span>1</span><div><strong>Create a repository</strong><small>Upload the contents of the <code>site</code> folder.</small></div></li>
+          <li><span>2</span><div><strong>Open Settings → Pages</strong><small>Deploy from the main branch and root folder.</small></div></li>
+          <li><span>3</span><div><strong>Publish your link</strong><small>Update the repository URL in the README when ready.</small></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="faq" class="shell section-pad faq-section">
+      <div class="section-heading reveal">
+        <div>
+          <p class="kicker">FAQ</p>
+          <h2>Quick answers.</h2>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details class="reveal">
+          <summary>Does this website run the Vortex tools?</summary>
+          <p>No. It is a visual showcase and community landing page. It intentionally contains no operational scanning, exploitation, credential, denial-of-service, or remote-shell logic.</p>
+        </details>
+        <details class="reveal delay-1">
+          <summary>Can it be hosted on GitHub Pages?</summary>
+          <p>Yes. Upload the contents of the <code>site</code> folder and enable GitHub Pages. Everything is plain HTML, CSS, and JavaScript.</p>
+        </details>
+        <details class="reveal delay-2">
+          <summary>What does the Windows .exe do?</summary>
+          <p>It starts a tiny local-only web server, opens the showcase in your default browser, and serves the exact same static files from the package. It binds to <code>127.0.0.1</code> and does not expose the site to your network.</p>
+        </details>
+        <details class="reveal">
+          <summary>Where can I join the community?</summary>
+          <p>Use the Discord buttons throughout this page or visit the invite shown in the original Vortex interface.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta-section section-pad">
+      <div class="shell cta-card reveal">
+        <div>
+          <p class="kicker">Enter the Vortex</p>
+          <h2>Connect with the community.</h2>
+          <p>Share feedback, follow project updates, and discuss responsible educational use.</p>
+        </div>
+        <a class="button button-primary" href="https://discord.gg/PwpavmY6Kv" target="_blank" rel="noopener noreferrer">Join the Discord <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">V</span><span>VORTEX</span></a>
+      <p>Educational showcase. Use security tooling only with explicit authorization.</p>
+      <div class="footer-links">
+        <a href="#safety">Responsible use</a>
+        <a href="https://discord.gg/PwpavmY6Kv" target="_blank" rel="noopener noreferrer">Discord ↗</a>
+      </div>
+    </div>
+    <div class="shell footer-bottom"><span>© <span data-year></span> Vortex Showcase</span><span>Built for GitHub Pages</span></div>
+  </footer>
+
+  <dialog class="image-modal" data-modal>
+    <button class="modal-close" type="button" aria-label="Close image viewer" data-modal-close>×</button>
+    <img src="" alt="" data-modal-image />
+  </dialog>
+
+  <noscript><div class="noscript">This showcase works without JavaScript, but animations and the image viewer will be unavailable.</div></noscript>
+</body>
+</html>

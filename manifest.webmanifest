@@ -1,0 +1,17 @@
+{
+  "name": "Vortex Showcase",
+  "short_name": "Vortex",
+  "description": "Educational security toolkit interface showcase for authorized environments.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07090d",
+  "theme_color": "#07090d",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
